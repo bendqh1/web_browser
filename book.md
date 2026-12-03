@@ -6,6 +6,6 @@ Just download a lightweight web browser without any bloatware based on the desig
 
 ## Pale Moon
 
-Pale Moon isn't hosted on GitHub.com.<br>
+Pale Moon web browser isn't hosted on GitHub.com.<br>
 It's repositories are hosted on repo.palemoon.org, an independently operated Git hosting service (hence similarity to GitHub in appearance)
 The project uses its own infrastructure and protection, including Anubis, the AAIS software (created by 2025, after the AI boom).
